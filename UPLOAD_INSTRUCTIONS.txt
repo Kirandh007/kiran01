@@ -1,0 +1,27 @@
+Upload everything inside this folder to GitHub:
+
+client
+server
+README.md
+package.json
+.gitignore
+
+Do not upload node_modules, dist, .env, or zip files.
+
+On GitHub, your repository home page must show:
+
+client
+server
+README.md
+package.json
+.gitignore
+
+Render frontend settings:
+Root Directory: client
+Build Command: npm install && npm run build
+Publish Directory: dist
+
+Render backend settings:
+Root Directory: server
+Build Command: npm install
+Start Command: npm start
